@@ -1,5 +1,15 @@
-app/layout.tsx
-app/page.tsx
-app/globals.css
-app/api/route.ts
-
+app/
+  layout.tsx
+  page.tsx
+  globals.css
+  api/
+    route.ts
+lib/
+  auth.ts
+  db.ts
+  paypal.ts
+  fonts.ts
+prisma/
+  schema.prisma
+package.json
+next.config.mjs
